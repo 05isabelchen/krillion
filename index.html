@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Dive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-seconds="25" data-per-round="7" data-shuffle="yes">
+  <!-- ============================================================
+       ✏️  EDIT YOUR QUESTIONS HERE
+       ------------------------------------------------------------
+       • Start each question with a line beginning with  ?
+       • Under it, put one accepted answer per line:
+             Answer | tier
+       • Tier can be a name or a number:
+             plankton (1)  too clever (2)  schooler (3)
+             rare (4)      deep cut (5)    one in a krillion (6)
+       • Extra spellings that should also count go before the | ,
+         separated by semicolons:   Rook; Castle | deep cut
+       • Lines starting with # are notes and are ignored.
+       • Game settings are on the <body> tag just above:
+             data-seconds   = seconds per prompt
+             data-per-round = prompts per game (0 = use all)
+             data-shuffle   = yes / no
+       • The title and birthday message are further down, in the
+         "HOME" section (look for id="home-title").
+       ============================================================ -->
+  <script id="questions" type="text/plain">
+? Name a mutual that we had before we met
+Sienna | plankton
+Will | plankton
+Cameron | too clever
+Alex Toohey | schooler
+Carol | rare
+Cody | rare
+Handson | deep cut
+Herman | deep cut
+Pailey | one in a krillion
+
+? Name a date we've been on
+Cooking date | plankton
+Eating out; Dinner dates | plankton
+Study Dates | too clever
+Valley Fair | schooler
+Grocery shopping; Playing house | schooler
+Fire Trails; Picnics | schooler
+Taco Bell Pacifica | schooler
+Sushi Date | schooler
+Escape Room | rare
+Union Square Ice Skating; Ice Skating | rare
+Double dates | rare
+Hunger Games; Movie date | rare
+Marshmello Rave | deep cut
+Worship Rave | deep cut
+Building legos | deep cut
+Tipsy golf; Mini-golf | deep cut
+Taco Bell make-it-minis | one in a krillion
+
+? Name a restaurant we've been to together (excluding boba/matcha)
+Malatang; Mala | plankton
+Wingstop | plankton
+Noodle Dynasty | too clever
+Tsuruya | schooler
+GangNam Tofu | schooler
+ImmThai | schooler
+Li's | schooler
+Shake Shack | rare
+Kajiken | rare
+Mensho | rare
+Chilis | rare
+Gochi | deep cut
+Binge | deep cut
+Happy Family Gourmet Inc | one in a krillion
+
+? Brawlers that we've used while playing together that we BOTH have
+Spike | plankton
+Edgar | plankton
+Doug | plankton
+Chuck | schooler
+Mandy | schooler
+Thunder Frogs | schooler
+R-T | schooler
+Griff | rare
+Lumi | rare
+Gigi | rare
+Meeple | rare
+Shelly | rare
+Chester | rare
+Ruffs | deep cut
+Sirius | deep cut
+Tick | deep cut
+Kaze | deep cut
+Vince | deep cut
+Damien | deep cut
+Pierce | one in a krillion
+Cosmo | one in a krillion
+Kit | one in a krillion
+
+? Song in our playlist
+One Of The Girls | plankton
+Stronger | plankton
+All The Stars | plankton
+A Sky Full of Stars | plankton
+How Deep Is Your Love | plankton
+DÁKITI | plankton
+greedy | plankton
+luther | plankton
+Cold Water | plankton
+Timeless | plankton
+Love Me Harder | plankton
+Moth To A Flame | plankton
+Reminder | plankton
+Flashing Lights | plankton
+Popular | plankton
+Scared to Be Lonely | plankton
+pov | plankton
+You Right | plankton
+Is There Someone Else? | plankton
+Saturn | plankton
+The Color Violet | plankton
+Love Galore | plankton
+The Weekend | plankton
+LOYALTY. | plankton
+Novacane | plankton
+Kiss It Better | plankton
+Lose My Mind | plankton
+NIGHTS LIKE THIS (The Kid LAROI) | plankton
+My Only Vice | plankton
+Nights Like This (Kehlani) | too clever
+30 For 30 | too clever
+Close | too clever
+For You | too clever
+Kiss and Make Up | too clever
+Fair Trade | too clever
+Good Morning | too clever
+Dial Drunk | too clever
+Heartbeat | too clever
+Bed | too clever
+Earrings | too clever
+Handlebars | too clever
+Hong Kong | too clever
+BMF | too clever
+DIE TRYING | too clever
+Staring At The Sun | too clever
+RATHER LIE | too clever
+TIT FOR TAT | too clever
+Shiver | too clever
+Got Me Started | too clever
+Strategy | too clever
+No Pole | too clever
+Mona Lisa | too clever
+dRuNk | rare
+GIRLS | rare
+Risk | rare
+Scorsese Baby Daddy | rare
+obvious | rare
+off the table | rare
+As You Are | rare
+16 | rare
+What Was That | rare
+Why Why Why | rare
+Sweet Boy | rare
+You | rare
+Feel Good | rare
+All You Need To Know | rare
+Forever | rare
+Flower In A Hurricane | rare
+Body Back | deep cut
+Just For A Moment | deep cut
+Flatline | deep cut
+Need Your Love | deep cut
+Funny | deep cut
+Back To U | deep cut
+Dear god | deep cut
+Siren sounds | deep cut
+Side Effects | deep cut
+Dashboard | deep cut
+Staying Still | deep cut
+Power Trip | deep cut
+Crazy Girl | one in a krillion
+Lost in It | one in a krillion
+Love Letter | one in a krillion
+
+? Game we've played together
+Brawl Stars | plankton
+Krillion; Puffer Party | plankton
+Kabloom | too clever
+Super Smash | schooler
+Pokopia | schooler
+Building Legos (I guess) | rare
+Mini-golf; Tipsy golf | rare
+Cambio | rare
+Word Hunt | deep cut
+Escape Room | deep cut
+Wavelength | one in a krillion
+
+? Name a Masterchef Season 9 contestant
+Gerron | plankton
+Caesar | plankton
+Ashley | plankton
+Shanika | plankton
+Emily | plankton
+Bowen | plankton
+Samantha | plankton
+Farhan | plankton
+Chelsea; Annoying bitch | plankton
+SJ | schooler
+Taylor | schooler
+Julia | schooler
+Ralph | schooler
+Matt | rare
+Ryan | rare
+Mark | rare
+Darrick | rare
+Lindsay | deep cut
+Juni | deep cut
+Alecia | deep cut
+Olusola | deep cut
+Stephanie  | deep cut
+Sid | one in a krillion
+Sal | one in a krillion
+  </script>
+
+  <!-- The scrolling ocean -->
+  <div id="viewport"><div id="world"></div></div>
+
+  <!-- Effects layers -->
+  <div id="speedlines"></div>
+  <div id="vignette"></div>
+  <div id="flash"></div>
+  <div id="fx"></div>
+
+  <!-- The krill (stays put on screen; the ocean moves around it) -->
+  <div id="krill">
+    <div class="krill-inner">
+      <svg viewBox="0 0 130 80" aria-hidden="true">
+        <g class="antennae" stroke="#ff9e8a" stroke-width="2.2" fill="none" stroke-linecap="round">
+          <path d="M104 36 C 116 20, 122 10, 127 6" />
+          <path d="M104 39 C 120 32, 126 24, 129 18" />
+        </g>
+        <g class="legs" stroke="#ff8a78" stroke-width="3" stroke-linecap="round">
+          <line x1="38" y1="46" x2="35" y2="60" />
+          <line x1="48" y1="48" x2="45" y2="63" />
+          <line x1="58" y1="49" x2="55" y2="64" />
+          <line x1="68" y1="49" x2="65" y2="64" />
+          <line x1="78" y1="48" x2="75" y2="62" />
+        </g>
+        <path class="tail" d="M22 40 L3 28 L8 41 L3 54 Z" fill="#ff7a6b" />
+        <ellipse cx="32" cy="41" rx="12" ry="9" fill="#ff8d7b" />
+        <ellipse cx="47" cy="41" rx="13" ry="11" fill="#ff9a85" />
+        <ellipse cx="63" cy="40" rx="14" ry="12" fill="#ffa78e" />
+        <ellipse cx="86" cy="38" rx="19" ry="14" fill="#ffb59a" />
+        <path d="M40 34 Q47 30 54 34 M56 33 Q63 29 70 33" stroke="#ff8070" stroke-width="1.6" fill="none" opacity=".6" />
+        <circle cx="99" cy="33" r="6" fill="#1b1030" />
+        <circle cx="100.8" cy="31.2" r="2" fill="#fff" />
+        <circle cx="91" cy="43" r="3.4" fill="#ff6f91" opacity=".5" />
+        <path d="M99 44 Q103 47 107 43" stroke="#1b1030" stroke-width="1.8" fill="none" stroke-linecap="round" />
+        <!-- party hat -->
+        <g class="hat">
+          <path d="M80 26 L91 3 L100 27 Z" fill="#ffd166" />
+          <path d="M84 18 L96 18 M82 23 L99 23" stroke="#ff6b8b" stroke-width="2.4" />
+          <circle cx="91" cy="3" r="3.6" fill="#ff6b8b" />
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- HUD -->
+  <header id="hud" class="hidden">
+    <div class="pill" id="hud-title">Darren Deep Dive</div>
+    <div class="pill" id="dots"></div>
+    <div class="pill hud-depth"><span id="hud-depth">0</span><small> m</small></div>
+  </header>
+
+  <!-- Tier banner -->
+  <div id="banner"><div id="banner-name"></div><div id="banner-sub"></div></div>
+
+  <!-- HOME  (✏️ change the title and birthday message here) -->
+  <section id="home">
+    <div class="home-top">
+      <h1 id="home-title">Darren's Deep Dive</h1>
+      <p id="home-message">Happy birthday Darren! Dive as deep as you can 🎂</p>
+    </div>
+    <div class="panel home-panel">
+      <div class="row">
+        <button id="btn-play" class="primary big">Start the dive</button>
+      </div>
+      <p class="how">Each prompt has lots of right answers. Name one in 25 seconds. The rarer your answer, the deeper your krill dives. Seven prompts, 7,000 m to the trench floor.</p>
+      <div id="tier-chips" class="chips"></div>
+    </div>
+  </section>
+
+  <!-- PLAY -->
+  <section id="play" class="panel hidden">
+    <div id="ask">
+      <div class="play-top">
+        <span id="q-num" class="muted">Prompt 1 of 7</span>
+        <span class="timer-num"><span id="timer-text">25</span>s</span>
+      </div>
+      <div class="timer"><div id="timer-bar"></div></div>
+      <h2 id="prompt-text"></h2>
+      <form id="answer-form" autocomplete="off">
+        <input id="answer-input" type="text" placeholder="Type an answer…" spellcheck="false" autocapitalize="off">
+        <button type="submit" class="primary">Dive</button>
+      </form>
+      <div id="feedback" class="feedback"></div>
+      <div class="row center">
+        <button id="btn-pass" class="ghost">Pass</button>
+        <button id="btn-quit" class="ghost">Quit</button>
+      </div>
+    </div>
+    <div id="after" class="hidden">
+      <div id="result-line"></div>
+      <details id="reveal" class="reveal">
+        <summary>See every accepted answer</summary>
+        <ul id="reveal-list"></ul>
+      </details>
+      <button id="btn-next" class="primary big wide">Keep diving ↓</button>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" class="panel hidden">
+    <p class="muted center">Your krill reached</p>
+    <div id="final-depth">0 m</div>
+    <div id="final-sub" class="center"></div>
+    <p id="final-message" class="center"></p>
+    <ol id="summary"></ol>
+    <div class="row center">
+      <button id="btn-copy">Copy result</button>
+      <button id="btn-again">Dive again</button>
+      <button id="btn-home" class="primary">Surface</button>
+    </div>
+  </section>
+
+  <!-- SONION  (pops up at the end of the dive; change the text here) -->
+  <section id="sonion" class="hidden" role="dialog" aria-modal="true" aria-labelledby="sonion-title">
+    <div class="sonion-card">
+      <h2 id="sonion-title">Congratulations Sonion!</h2>
+      <img src="sonion.jpg" alt="Sonion, an onion with a face and a mustache">
+      <button id="btn-sonion" class="primary big">See my results</button>
+    </div>
+  </section>
+
+  <div id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
